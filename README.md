@@ -1,4 +1,5 @@
-# OPERATING-SYSTEM-ASSWhat this is about
+# OPERATING-SYSTEM-ASS
+What this is about
 
 The assignment asks how UX and UI design work in native Android apps, and how to use them in an AI-based app. For this I picked my own idea called StudyMate AI, a study planner for students.
 
